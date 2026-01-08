@@ -1,0 +1,6 @@
+- [x] Create script.js for dark mode toggle functionality
+- [x] Update responsive website.css to support dark mode with CSS variables
+- [x] Update index.html to add camping tools section with cards
+- [x] Update index.html to add safety and instructions section
+- [x] Add dark mode toggle button to header
+- [x] Fix HTML structure and remove errors
